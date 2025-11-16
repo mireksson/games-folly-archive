@@ -37,8 +37,10 @@ walker::~walker()
 	
 void walker::setDirection(int iXvector, int iYvector)
 {
+	/*
 	m_fXvector = iXvector;
 	m_fYvector = iYvector;
+
 	if (iXvector != 0)
 		if (iXvector > 0)
 			m_fXvector = iXvector / iXvector;
@@ -51,7 +53,6 @@ void walker::setDirection(int iXvector, int iYvector)
 		else
 			m_fYvector = iYvector / -iYvector;
 
-
 	if (iXvector * iYvector != 0)
 	{
 		m_fXVel = m_fTotalVel * cos( 0.785398f );
@@ -62,12 +63,13 @@ void walker::setDirection(int iXvector, int iYvector)
 		m_fXVel = abs(m_fXvector) * m_fTotalVel;
 		m_fYVel = abs(m_fYvector) * m_fTotalVel;
 	}
+	*/
 }
 
 void walker::setSpeed(float fSpeed)
 {
 	m_fTotalVel = fSpeed;
-	setDirection(m_fXvector, m_fYvector);
+	//setDirection(m_fXvector, m_fYvector);
 }
 
 float walker::distance(unsigned int x1, unsigned int y1, unsigned int x2, unsigned int y2)
@@ -97,7 +99,7 @@ void walker::moveToInd(Tterrain *pkTerrain, unsigned int uiX, unsigned int uiY)
 	}
 }
 
-void walker::updateOnFrame(Tterrain *pkTerrain, unsigned int uiTime)
+void walker::updateOnFrame(Tterrain *pkTerrain, unsigned int uiFrameTime)
 {
 	terrainNode *pkTerrainNode = pkTerrain->atPosition(m_fX, m_fY);
 	//m_pkLastVisited = pkTerrainNode;
@@ -115,7 +117,17 @@ void walker::updateOnFrame(Tterrain *pkTerrain, unsigned int uiTime)
 		{
 			int uiXvector = m_pkCurrentDestination->m_uiMidX - midX(),
 				uiYvector = m_pkCurrentDestination->m_uiMidY - midY();
-			this->setDirection(uiXvector, uiYvector);
+
+			float tilePixelSize = 48.0f;
+			float desiredPixelMovePerFrame = (m_fTotalVel * tilePixelSize) * (float(uiFrameTime) / 1000.0f);
+
+			// current move vector, formula: sqrt(x^2 + y^2)
+			float currentDirectionLength = sqrt(uiXvector * uiXvector + uiYvector * uiYvector);
+
+			// normalize vector and scale to desired move per frame
+			m_fXvector = desiredPixelMovePerFrame * (uiXvector / currentDirectionLength);
+			m_fYvector = desiredPixelMovePerFrame * (uiYvector / currentDirectionLength);
+			
 			m_fX += m_fXvector;
 			m_fY += m_fYvector;
 		}

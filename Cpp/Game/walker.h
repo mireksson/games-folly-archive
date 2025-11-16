@@ -71,7 +71,7 @@ public:
 	void moveToInd(Tterrain *pkTerrain, unsigned int uiX, unsigned int uiY);
 	void moveToPos(Tterrain *pkTerrain, unsigned int uiX, unsigned int uiY);
 	
-	void updateOnFrame(Tterrain *pkTerrain, unsigned int uiTime);
+	void updateOnFrame(Tterrain *pkTerrain, unsigned int uiFrameTime);
 
 	void navigate( Tterrain *pkTerrain );
 

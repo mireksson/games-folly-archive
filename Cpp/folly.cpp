@@ -71,7 +71,8 @@ void folly::onInitDone()
 	m_kCheep.loadBmp(".\\images\\folly.bmp", true, 0, 255, 0);
 	m_kCheep.init( m_pkScreen );
 	m_kCheep.moveToInd(&m_kTerrain, 1, 1);
-	m_kCheep.setSpeed(6.0f);
+
+	m_kCheep.setSpeed(1.2f); // tiles per second
 
 	//m_kCheep.setPosition( m_kCheep.x()+ 10 , m_kCheep.y() + 10 );
 	m_kCheep.resetLastPos();
@@ -89,7 +90,7 @@ void folly::onInitDone()
 		Twalker *pkWalker = new Twalker;
 		pkWalker->loadBmp(".\\images\\wolf.bmp", true, 0, 255, 0);
 		pkWalker->init( m_pkScreen );
-		pkWalker->setSpeed(6.0f);
+		pkWalker->setSpeed(1.0f);  // tiles per second
 		pkWalker->checkPointsEnabled(true);
 		
 		/*
@@ -152,16 +153,21 @@ void folly::onIdle(unsigned int uiTime)
 {	
 	TWolfList::iterator itr;
 
+	if (m_uiFrameTimeWait == 0)
+	{
+		m_uiFrameTimeWait = 1000 / 60;
+	}
+
 	if (uiTime-m_uiTime >= m_uiFrameTimeWait)
 	{
 		m_uiTime = uiTime;
 		m_uiFPS++;
 		////////////////////////////////
-		m_kCheep.updateOnFrame(&m_kTerrain, uiTime);
+		m_kCheep.updateOnFrame(&m_kTerrain, m_uiFrameTimeWait);
 		
 		for (itr = m_kWolfList.begin(); itr != m_kWolfList.end(); itr++)
 		{
-			(*itr)->updateOnFrame(&m_kTerrain, uiTime);
+			(*itr)->updateOnFrame(&m_kTerrain, m_uiFrameTimeWait);
 			(*itr)->setHuntingNode(&m_kTerrain, m_kCheep.nodeLastVisited() );
 		}
 
@@ -171,12 +177,13 @@ void folly::onIdle(unsigned int uiTime)
 		//
 		if (uiTime-m_ui1SecTime >= 1000)
 		{
-			//
+			/*
 			if ( (m_uiFPS < 50) && (m_uiFrameTimeWait > 0))
 				m_uiFrameTimeWait--;
 			else if (m_uiFPS > 53)
 				m_uiFrameTimeWait++;
-			//
+			*/
+
 			itoa(m_uiFPS, m_pcText, 10);
 			m_kText = "FPS=";
 			m_kText += m_pcText;	
