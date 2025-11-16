@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Astar">
+      <UniqueIdentifier>{30e57374-f24c-4f52-8310-47edbcbf8ba5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Game">
+      <UniqueIdentifier>{eb613e0e-b566-4edf-883c-b9b4534bd3a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="strClasses">
+      <UniqueIdentifier>{3714f585-be55-4488-9b5e-bc57b621cfbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SdlClasses">
+      <UniqueIdentifier>{a1b653e2-2a58-482c-ae0d-ccf8b7089989}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SdlClasses\Font">
+      <UniqueIdentifier>{1cad7ce3-9598-4a0d-83aa-fb86fe7bcab3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LibFiles">
+      <UniqueIdentifier>{8f58c298-d5e1-4946-8ee5-bdaefec687f1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Astar\Astar.cpp">
+      <Filter>Astar</Filter>
+    </ClCompile>
+    <ClCompile Include="Astar\AstarGraph.cpp">
+      <Filter>Astar</Filter>
+    </ClCompile>
+    <ClCompile Include="Astar\AstarPath.cpp">
+      <Filter>Astar</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\terrain.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="Game\walker.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrBasicNode.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrIndex.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrList.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrNode.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrRootNode.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrTree.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="strClasses\StrTreeNode.cpp">
+      <Filter>strClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLClasses\SdlApplication.cpp">
+      <Filter>SdlClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLClasses\SdlCamera.cpp">
+      <Filter>SdlClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLClasses\SdlSprite.cpp">
+      <Filter>SdlClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLClasses\SdlSpritesDraw.cpp">
+      <Filter>SdlClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="SDLClasses\SdlText.cpp">
+      <Filter>SdlClasses</Filter>
+    </ClCompile>
+    <ClCompile Include="folly.cpp" />
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Astar\Astar.h">
+      <Filter>Astar</Filter>
+    </ClInclude>
+    <ClInclude Include="Astar\AstarGraph.h">
+      <Filter>Astar</Filter>
+    </ClInclude>
+    <ClInclude Include="Astar\AstarPath.h">
+      <Filter>Astar</Filter>
+    </ClInclude>
+    <ClInclude Include="Astar\priorityQueue.h">
+      <Filter>Astar</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\terrain.h">
+      <Filter>Game</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\walker.h">
+      <Filter>Game</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrBasicNode.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrIndex.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrList.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrNode.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrRootNode.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrTree.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="strClasses\StrTreeNode.h">
+      <Filter>strClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="SDL_ttf\SDL_ttf.h">
+      <Filter>SdlClasses\Font</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLClasses\SdlApplication.h">
+      <Filter>SdlClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLClasses\SdlCamera.h">
+      <Filter>SdlClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLClasses\SdlSprite.h">
+      <Filter>SdlClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLClasses\SdlSpritesDraw.h">
+      <Filter>SdlClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="SDLClasses\SdlText.h">
+      <Filter>SdlClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="folly.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="SDL\lib\SDL.lib">
+      <Filter>LibFiles</Filter>
+    </Library>
+    <Library Include="SDL\lib\SDLmain.lib">
+      <Filter>LibFiles</Filter>
+    </Library>
+    <Library Include="SDL_ttf\lib\SDL_ttf.lib">
+      <Filter>LibFiles</Filter>
+    </Library>
+  </ItemGroup>
+</Project>
