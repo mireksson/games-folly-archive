@@ -1,0 +1,10 @@
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+  <DebugInformationFormat>Zi</DebugInformationFormat>
+  <FunctionLevelLinking>true</FunctionLevelLinking>
+</PropertyGroup>
+
+<ItemDefinitionGroup>
+  <Link>
+    <AdditionalDependencies>legacy_stdio_definitions.lib;%(AdditionalDependencies)</AdditionalDependencies>
+  </Link>
+</ItemDefinitionGroup>

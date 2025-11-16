@@ -139,9 +139,6 @@
     <Library Include="SDL\lib\SDL.lib">
       <Filter>LibFiles</Filter>
     </Library>
-    <Library Include="SDL\lib\SDLmain.lib">
-      <Filter>LibFiles</Filter>
-    </Library>
     <Library Include="SDL_ttf\lib\SDL_ttf.lib">
       <Filter>LibFiles</Filter>
     </Library>
