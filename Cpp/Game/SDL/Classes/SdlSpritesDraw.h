@@ -1,7 +1,7 @@
 #ifndef SDL_SPRITE_DRAW_H
 #define SDL_SPRITE_DRAW_H
 
-#include "SDL.h"
+#include "..\Include\SDL.h"
 #include "SDLSprite.h"
 #include "SDLCamera.h"
 

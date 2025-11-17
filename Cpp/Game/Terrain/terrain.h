@@ -1,7 +1,7 @@
 #ifndef TERRAIN_H
 #define TERRAIN_H
 
-#include "Sdl.h"
+#include "..\SDL\include\SDL.h"
 #include "..\Astar\AstarGraph.h"
 
 typedef struct terrainNode TterrainNode;

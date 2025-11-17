@@ -1,146 +1,324 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Astar">
-      <UniqueIdentifier>{30e57374-f24c-4f52-8310-47edbcbf8ba5}</UniqueIdentifier>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FFF3062E-3412-46D2-AC0B-58C6E001DFC3}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Game">
-      <UniqueIdentifier>{eb613e0e-b566-4edf-883c-b9b4534bd3a8}</UniqueIdentifier>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5D2E4503-7CF4-4F14-B0BD-01798E10A35F}</UniqueIdentifier>
     </Filter>
-    <Filter Include="strClasses">
-      <UniqueIdentifier>{3714f585-be55-4488-9b5e-bc57b621cfbb}</UniqueIdentifier>
+    <Filter Include="Lib Files">
+      <UniqueIdentifier>{A0CA0674-38E7-4E1D-8F91-114BFAC3EEFC}</UniqueIdentifier>
     </Filter>
-    <Filter Include="SdlClasses">
-      <UniqueIdentifier>{a1b653e2-2a58-482c-ae0d-ccf8b7089989}</UniqueIdentifier>
+    <Filter Include="Source Files\Game">
+      <UniqueIdentifier>{B8A039AC-539C-42BA-BAB5-A44692F664C6}</UniqueIdentifier>
     </Filter>
-    <Filter Include="SdlClasses\Font">
-      <UniqueIdentifier>{1cad7ce3-9598-4a0d-83aa-fb86fe7bcab3}</UniqueIdentifier>
+    <Filter Include="Source Files\Game\Astar">
+      <UniqueIdentifier>{85C5AD85-46E9-4FF9-84A9-5413E4F46741}</UniqueIdentifier>
     </Filter>
-    <Filter Include="LibFiles">
-      <UniqueIdentifier>{8f58c298-d5e1-4946-8ee5-bdaefec687f1}</UniqueIdentifier>
+    <Filter Include="Source Files\Game\SDL">
+      <UniqueIdentifier>{63358BEE-1BD2-4991-8592-AB3ABCAF62C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game\SDL\Classes">
+      <UniqueIdentifier>{86E80182-E2EE-44C5-86A9-79CA4147B51D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game\StrClasses">
+      <UniqueIdentifier>{1E8D2F19-41E2-4B8D-A0C4-9ABC0BFEF6AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game\Terrain">
+      <UniqueIdentifier>{6F3C8FFE-5E35-4E99-AADA-11E90547BC55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game\Walker">
+      <UniqueIdentifier>{F8FF6DE4-2098-49A7-99FF-B1BE3BF6D432}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game">
+      <UniqueIdentifier>{564F48E8-F5A5-4D0F-AADE-570DF8B5039D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\Astar">
+      <UniqueIdentifier>{141ADCD8-FD67-49C3-80F4-6A5B017821B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\SDL">
+      <UniqueIdentifier>{42070622-791C-4E19-8BDA-550BEF9A126D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\SDL\Classes">
+      <UniqueIdentifier>{B3905D61-B95B-49ED-A474-AE8CABF39906}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\SDL\Include">
+      <UniqueIdentifier>{B2DA03B5-F802-4E1F-8AD6-08BA6E4FA786}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\SDL\Include\Tff">
+      <UniqueIdentifier>{67CB69FA-43D2-4FE3-AF6A-A5CD513FD07B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\StrClasses">
+      <UniqueIdentifier>{CF5F067F-E209-4DC6-BD7E-F76FD8548DFC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\Terrain">
+      <UniqueIdentifier>{35CF794E-9E90-4C63-8E85-66809F08B8B6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\Walker">
+      <UniqueIdentifier>{837610F2-67A5-4663-BAED-E90C1E02A6F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib Files\Game">
+      <UniqueIdentifier>{9F9E8C6D-867F-4FF4-B41E-5E453A7924C2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib Files\Game\SDL">
+      <UniqueIdentifier>{BD5E2316-AB1A-48FB-AFFD-EABEA611243B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib Files\Game\SDL\Libs">
+      <UniqueIdentifier>{A93FA650-061B-4B8B-BF65-E7512B2893FB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib Files\Game\SDL\Libs\Tff">
+      <UniqueIdentifier>{4BD57F04-C62F-414A-9CA3-55DE46935AAB}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Astar\Astar.cpp">
-      <Filter>Astar</Filter>
+    <ClCompile Include="Game\Astar\Astar.cpp">
+      <Filter>Source Files\Game\Astar</Filter>
     </ClCompile>
-    <ClCompile Include="Astar\AstarGraph.cpp">
-      <Filter>Astar</Filter>
+    <ClCompile Include="Game\Astar\AstarGraph.cpp">
+      <Filter>Source Files\Game\Astar</Filter>
     </ClCompile>
-    <ClCompile Include="Astar\AstarPath.cpp">
-      <Filter>Astar</Filter>
+    <ClCompile Include="Game\Astar\AstarPath.cpp">
+      <Filter>Source Files\Game\Astar</Filter>
     </ClCompile>
-    <ClCompile Include="Game\terrain.cpp">
-      <Filter>Game</Filter>
+    <ClCompile Include="Game\SDL\Classes\SdlApplication.cpp">
+      <Filter>Source Files\Game\SDL\Classes</Filter>
     </ClCompile>
-    <ClCompile Include="Game\walker.cpp">
-      <Filter>Game</Filter>
+    <ClCompile Include="Game\SDL\Classes\SdlCamera.cpp">
+      <Filter>Source Files\Game\SDL\Classes</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrBasicNode.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\SDL\Classes\SdlSprite.cpp">
+      <Filter>Source Files\Game\SDL\Classes</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrIndex.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\SDL\Classes\SdlSpritesDraw.cpp">
+      <Filter>Source Files\Game\SDL\Classes</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrList.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\SDL\Classes\SdlText.cpp">
+      <Filter>Source Files\Game\SDL\Classes</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrNode.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrBasicNode.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrRootNode.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrIndex.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrTree.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrList.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="strClasses\StrTreeNode.cpp">
-      <Filter>strClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrNode.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="SDLClasses\SdlApplication.cpp">
-      <Filter>SdlClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrRootNode.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="SDLClasses\SdlCamera.cpp">
-      <Filter>SdlClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrTree.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="SDLClasses\SdlSprite.cpp">
-      <Filter>SdlClasses</Filter>
+    <ClCompile Include="Game\StrClasses\StrTreeNode.cpp">
+      <Filter>Source Files\Game\StrClasses</Filter>
     </ClCompile>
-    <ClCompile Include="SDLClasses\SdlSpritesDraw.cpp">
-      <Filter>SdlClasses</Filter>
+    <ClCompile Include="Game\Terrain\terrain.cpp">
+      <Filter>Source Files\Game\Terrain</Filter>
     </ClCompile>
-    <ClCompile Include="SDLClasses\SdlText.cpp">
-      <Filter>SdlClasses</Filter>
+    <ClCompile Include="Game\Walker\walker.cpp">
+      <Filter>Source Files\Game\Walker</Filter>
     </ClCompile>
-    <ClCompile Include="folly.cpp" />
-    <ClCompile Include="main.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="Astar\Astar.h">
-      <Filter>Astar</Filter>
+    <ClCompile Include="Game\folly.cpp">
+      <Filter>Source Files\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClInclude Include="Game\Astar\Astar.h">
+      <Filter>Header Files\Game\Astar</Filter>
     </ClInclude>
-    <ClInclude Include="Astar\AstarGraph.h">
-      <Filter>Astar</Filter>
+    <ClInclude Include="Game\Astar\AstarGraph.h">
+      <Filter>Header Files\Game\Astar</Filter>
     </ClInclude>
-    <ClInclude Include="Astar\AstarPath.h">
-      <Filter>Astar</Filter>
+    <ClInclude Include="Game\Astar\AstarPath.h">
+      <Filter>Header Files\Game\Astar</Filter>
     </ClInclude>
-    <ClInclude Include="Astar\priorityQueue.h">
-      <Filter>Astar</Filter>
+    <ClInclude Include="Game\Astar\priorityQueue.h">
+      <Filter>Header Files\Game\Astar</Filter>
     </ClInclude>
-    <ClInclude Include="Game\terrain.h">
-      <Filter>Game</Filter>
+    <ClInclude Include="Game\SDL\Classes\SdlApplication.h">
+      <Filter>Header Files\Game\SDL\Classes</Filter>
     </ClInclude>
-    <ClInclude Include="Game\walker.h">
-      <Filter>Game</Filter>
+    <ClInclude Include="Game\SDL\Classes\SdlCamera.h">
+      <Filter>Header Files\Game\SDL\Classes</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrBasicNode.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Classes\SdlSprite.h">
+      <Filter>Header Files\Game\SDL\Classes</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrIndex.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Classes\SdlSpritesDraw.h">
+      <Filter>Header Files\Game\SDL\Classes</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrList.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Classes\SdlText.h">
+      <Filter>Header Files\Game\SDL\Classes</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrNode.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\Tff\SDL_ttf.h">
+      <Filter>Header Files\Game\SDL\Include\Tff</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrRootNode.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\begin_code.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrTree.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\close_code.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="strClasses\StrTreeNode.h">
-      <Filter>strClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDL_ttf\SDL_ttf.h">
-      <Filter>SdlClasses\Font</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_active.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDLClasses\SdlApplication.h">
-      <Filter>SdlClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_audio.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDLClasses\SdlCamera.h">
-      <Filter>SdlClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_byteorder.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDLClasses\SdlSprite.h">
-      <Filter>SdlClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_cdrom.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDLClasses\SdlSpritesDraw.h">
-      <Filter>SdlClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_config.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="SDLClasses\SdlText.h">
-      <Filter>SdlClasses</Filter>
+    <ClInclude Include="Game\SDL\Include\SDL_config_dreamcast.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
     </ClInclude>
-    <ClInclude Include="folly.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <Library Include="SDL\lib\SDL.lib">
-      <Filter>LibFiles</Filter>
-    </Library>
-    <Library Include="SDL_ttf\lib\SDL_ttf.lib">
-      <Filter>LibFiles</Filter>
-    </Library>
+    <ClInclude Include="Game\SDL\Include\SDL_config_macos.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_macosx.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_minimal.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_nds.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_os2.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_symbian.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_config_win32.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_copying.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_cpuinfo.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_endian.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_error.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_events.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_getenv.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_joystick.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_keyboard.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_keysym.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_loadso.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_main.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_mouse.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_mutex.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_name.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_opengl.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_platform.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_quit.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_rwops.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_stdinc.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_syswm.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_thread.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_timer.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_types.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_version.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\SDL\Include\SDL_video.h">
+      <Filter>Header Files\Game\SDL\Include</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrBasicNode.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrIndex.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrList.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrNode.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrRootNode.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrTree.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\StrClasses\StrTreeNode.h">
+      <Filter>Header Files\Game\StrClasses</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Terrain\terrain.h">
+      <Filter>Header Files\Game\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\Walker\walker.h">
+      <Filter>Header Files\Game\Walker</Filter>
+    </ClInclude>
+    <ClInclude Include="Game\folly.h">
+      <Filter>Header Files\Game</Filter>
+    </ClInclude>
+    <None Include="Game\SDL\Libs\Tff\SDL_ttf.lib">
+      <Filter>Lib Files\Game\SDL\Libs\Tff</Filter>
+    </None>
+    <None Include="Game\SDL\Libs\SDL.lib">
+      <Filter>Lib Files\Game\SDL\Libs</Filter>
+    </None>
+    <None Include="Game\SDL\Libs\SDLmain.lib">
+      <Filter>Lib Files\Game\SDL\Libs</Filter>
+    </None>
   </ItemGroup>
 </Project>

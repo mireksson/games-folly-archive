@@ -1,7 +1,7 @@
 #ifndef SDL_CAMERA_H
 #define SDL_CAMERA_H
 
-#include "SDL.h"
+#include "..\Include\SDL.h"
 
 typedef class SdlCamera TSdlCamera;
 

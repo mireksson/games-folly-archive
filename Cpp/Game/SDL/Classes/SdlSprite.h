@@ -1,7 +1,7 @@
 #ifndef SDL_SPRITE_H
 #define SDL_SPRITE_H
 
-#include "SDL.h"
+#include "..\Include\SDL.h"
 
 typedef class SdlSprite TSdlSprite;
 

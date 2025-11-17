@@ -22,12 +22,14 @@
     <UseOfMfc>false</UseOfMfc>
     <CharacterSet>MultiByte</CharacterSet>
     <PlatformToolset>v145</PlatformToolset>
+    <IntDir>$(ProjectDir).release\Intermediate\</IntDir>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseOfMfc>false</UseOfMfc>
     <CharacterSet>MultiByte</CharacterSet>
     <PlatformToolset>v145</PlatformToolset>
+    <IntDir>$(ProjectDir).debug\Intermediate\</IntDir>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <ImportGroup Label="ExtensionSettings">
@@ -54,22 +56,6 @@
     <IncludePath>$(ProjectDir)SDL\include;$(ProjectDir)SDL_ttf\include;$(IncludePath)</IncludePath>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <ClCompile>
-      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
-      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
-      <FunctionLevelLinking>false</FunctionLevelLinking>
-      <Optimization>Disabled</Optimization>
-      <SuppressStartupBanner>true</SuppressStartupBanner>
-      <WarningLevel>Level3</WarningLevel>
-      <MinimalRebuild>true</MinimalRebuild>
-      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
-      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;SDL_MAIN_HANDLED;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AssemblerListingLocation>.\Debug\</AssemblerListingLocation>
-      <PrecompiledHeaderOutputFile>.\Debug\Folly.pch</PrecompiledHeaderOutputFile>
-      <ObjectFileName>.\Debug\</ObjectFileName>
-      <ProgramDataBaseFileName>.\Debug\</ProgramDataBaseFileName>
-      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
-    </ClCompile>
     <Midl>
       <SuppressStartupBanner>true</SuppressStartupBanner>
       <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
@@ -90,29 +76,20 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
       <SubSystem>Console</SubSystem>
       <OutputFile>.\Bin\Folly-Debug.exe</OutputFile>
-      <AdditionalDependencies>odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDLmain.lib;odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs\Tff;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs;$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IntermediateDirectory>$(ProjectDir).Debug\intermediate\</IntermediateDirectory>
+      <ProgramDatabaseFile>$(ProjectDir).debug\FinalPDB\$(TargetName).pdb</ProgramDatabaseFile>
     </Link>
     <PostBuildEvent>
       <Command>
       </Command>
     </PostBuildEvent>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)Game\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-    <ClCompile>
-      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
-      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
-      <StringPooling>true</StringPooling>
-      <FunctionLevelLinking>true</FunctionLevelLinking>
-      <Optimization>MaxSpeed</Optimization>
-      <SuppressStartupBanner>true</SuppressStartupBanner>
-      <WarningLevel>Level3</WarningLevel>
-      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;SDL_MAIN_HANDLED;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AssemblerListingLocation>.\Release\</AssemblerListingLocation>
-      <PrecompiledHeaderOutputFile>.\Release\Folly.pch</PrecompiledHeaderOutputFile>
-      <ObjectFileName>.\Release\</ObjectFileName>
-      <ProgramDataBaseFileName>.\Release\</ProgramDataBaseFileName>
-    </ClCompile>
     <Midl>
       <SuppressStartupBanner>true</SuppressStartupBanner>
       <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
@@ -132,59 +109,106 @@
       <SuppressStartupBanner>true</SuppressStartupBanner>
       <SubSystem>Console</SubSystem>
       <OutputFile>.\Bin\Folly.exe</OutputFile>
-      <AdditionalDependencies>odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDLmain.lib;odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs\Tff;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs;$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IgnoreSpecificDefaultLibraries>SDLmain.lib</IgnoreSpecificDefaultLibraries>
+      <IntermediateDirectory>$(ProjectDir).Release\intermediate\</IntermediateDirectory>
+      <ProgramDatabaseFile>$(ProjectDir).release\FinalPDB\$(TargetName).pdb</ProgramDatabaseFile>
     </Link>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)Game\SDL\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Astar\Astar.cpp" />
-    <ClCompile Include="Astar\AstarGraph.cpp" />
-    <ClCompile Include="Astar\AstarPath.cpp" />
-    <ClCompile Include="Game\terrain.cpp" />
-    <ClCompile Include="Game\walker.cpp" />
-    <ClCompile Include="strClasses\StrBasicNode.cpp" />
-    <ClCompile Include="strClasses\StrIndex.cpp" />
-    <ClCompile Include="strClasses\StrList.cpp" />
-    <ClCompile Include="strClasses\StrNode.cpp" />
-    <ClCompile Include="strClasses\StrRootNode.cpp" />
-    <ClCompile Include="strClasses\StrTree.cpp" />
-    <ClCompile Include="strClasses\StrTreeNode.cpp" />
-    <ClCompile Include="SDLClasses\SdlApplication.cpp" />
-    <ClCompile Include="SDLClasses\SdlCamera.cpp" />
-    <ClCompile Include="SDLClasses\SdlSprite.cpp" />
-    <ClCompile Include="SDLClasses\SdlSpritesDraw.cpp" />
-    <ClCompile Include="SDLClasses\SdlText.cpp" />
-    <ClCompile Include="folly.cpp" />
+    <ClCompile Include="Game\Astar\Astar.cpp" />
+    <ClCompile Include="Game\Astar\AstarGraph.cpp" />
+    <ClCompile Include="Game\Astar\AstarPath.cpp" />
+    <ClCompile Include="Game\SDL\Classes\SdlApplication.cpp" />
+    <ClCompile Include="Game\SDL\Classes\SdlCamera.cpp" />
+    <ClCompile Include="Game\SDL\Classes\SdlSprite.cpp" />
+    <ClCompile Include="Game\SDL\Classes\SdlSpritesDraw.cpp" />
+    <ClCompile Include="Game\SDL\Classes\SdlText.cpp" />
+    <ClCompile Include="Game\StrClasses\StrBasicNode.cpp" />
+    <ClCompile Include="Game\StrClasses\StrIndex.cpp" />
+    <ClCompile Include="Game\StrClasses\StrList.cpp" />
+    <ClCompile Include="Game\StrClasses\StrNode.cpp" />
+    <ClCompile Include="Game\StrClasses\StrRootNode.cpp" />
+    <ClCompile Include="Game\StrClasses\StrTree.cpp" />
+    <ClCompile Include="Game\StrClasses\StrTreeNode.cpp" />
+    <ClCompile Include="Game\Terrain\terrain.cpp" />
+    <ClCompile Include="Game\Walker\walker.cpp" />
+    <ClCompile Include="Game\folly.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Astar\Astar.h" />
-    <ClInclude Include="Astar\AstarGraph.h" />
-    <ClInclude Include="Astar\AstarPath.h" />
-    <ClInclude Include="Astar\priorityQueue.h" />
-    <ClInclude Include="Game\terrain.h" />
-    <ClInclude Include="Game\walker.h" />
-    <ClInclude Include="strClasses\StrBasicNode.h" />
-    <ClInclude Include="strClasses\StrIndex.h" />
-    <ClInclude Include="strClasses\StrList.h" />
-    <ClInclude Include="strClasses\StrNode.h" />
-    <ClInclude Include="strClasses\StrRootNode.h" />
-    <ClInclude Include="strClasses\StrTree.h" />
-    <ClInclude Include="strClasses\StrTreeNode.h" />
-    <ClInclude Include="SDL_ttf\SDL_ttf.h" />
-    <ClInclude Include="SDLClasses\SdlApplication.h" />
-    <ClInclude Include="SDLClasses\SdlCamera.h" />
-    <ClInclude Include="SDLClasses\SdlSprite.h" />
-    <ClInclude Include="SDLClasses\SdlSpritesDraw.h" />
-    <ClInclude Include="SDLClasses\SdlText.h" />
-    <ClInclude Include="folly.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <Library Include="SDL\lib\SDL.lib" />
-    <Library Include="SDL_ttf\lib\SDL_ttf.lib" />
+    <ClInclude Include="Game\Astar\Astar.h" />
+    <ClInclude Include="Game\Astar\AstarGraph.h" />
+    <ClInclude Include="Game\Astar\AstarPath.h" />
+    <ClInclude Include="Game\Astar\priorityQueue.h" />
+    <ClInclude Include="Game\SDL\Classes\SdlApplication.h" />
+    <ClInclude Include="Game\SDL\Classes\SdlCamera.h" />
+    <ClInclude Include="Game\SDL\Classes\SdlSprite.h" />
+    <ClInclude Include="Game\SDL\Classes\SdlSpritesDraw.h" />
+    <ClInclude Include="Game\SDL\Classes\SdlText.h" />
+    <ClInclude Include="Game\SDL\Include\Tff\SDL_ttf.h" />
+    <ClInclude Include="Game\SDL\Include\begin_code.h" />
+    <ClInclude Include="Game\SDL\Include\close_code.h" />
+    <ClInclude Include="Game\SDL\Include\SDL.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_active.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_audio.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_byteorder.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_cdrom.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_dreamcast.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_macos.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_macosx.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_minimal.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_nds.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_os2.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_symbian.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_config_win32.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_copying.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_cpuinfo.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_endian.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_error.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_events.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_getenv.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_joystick.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_keyboard.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_keysym.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_loadso.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_main.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_mouse.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_mutex.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_name.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_opengl.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_platform.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_quit.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_rwops.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_stdinc.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_syswm.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_thread.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_timer.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_types.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_version.h" />
+    <ClInclude Include="Game\SDL\Include\SDL_video.h" />
+    <ClInclude Include="Game\StrClasses\StrBasicNode.h" />
+    <ClInclude Include="Game\StrClasses\StrIndex.h" />
+    <ClInclude Include="Game\StrClasses\StrList.h" />
+    <ClInclude Include="Game\StrClasses\StrNode.h" />
+    <ClInclude Include="Game\StrClasses\StrRootNode.h" />
+    <ClInclude Include="Game\StrClasses\StrTree.h" />
+    <ClInclude Include="Game\StrClasses\StrTreeNode.h" />
+    <ClInclude Include="Game\Terrain\terrain.h" />
+    <ClInclude Include="Game\Walker\walker.h" />
+    <ClInclude Include="Game\folly.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
+  <ItemGroup>
+    <None Include="Game\SDL\Libs\Tff\SDL_ttf.lib" />
+    <None Include="Game\SDL\Libs\SDL.lib" />
+    <None Include="Game\SDL\Libs\SDLmain.lib" />
+  </ItemGroup>
 </Project>

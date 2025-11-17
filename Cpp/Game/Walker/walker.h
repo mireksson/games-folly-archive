@@ -1,8 +1,8 @@
 #ifndef WALKER_H
 #define WALKER_H
 
-#include ".\..\SdlClasses\SdlSprite.h"
-#include ".\terrain.h"
+#include "..\SDL\Classes\SdlSprite.h"
+#include "..\Terrain\terrain.h"
 #include "..\Astar\Astar.h"
 
 struct TCheckPoint

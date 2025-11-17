@@ -1,18 +1,18 @@
 #ifndef FOLLY_H
 #define FOLLY_H
 
-#include ".\SDLClasses\SdlApplication.h"
-#include ".\SDLClasses\SdlCamera.h"
-#include ".\SDLClasses\SdlSpritesDraw.h"
-#include ".\SDLClasses\Sdltext.h"
-#include ".\Game\terrain.h"
-#include ".\Game\walker.h"
+#include "SDL\Classes\SdlApplication.h"
+#include "SDL\Classes\SdlCamera.h"
+#include "SDL\Classes\SdlSpritesDraw.h"
+#include "SDL\Classes\SdlText.h"
+#include "Terrain\terrain.h"
+#include "Walker\walker.h"
 
 #include <string>
 #include <fstream>
 
-#include "SDL_ttf.h"
-#include ".\StrClasses\StrTree.h"
+#include "SDL\Include\Tff\SDL_ttf.h"
+#include "StrClasses\StrTree.h"
 
 using namespace std;
 

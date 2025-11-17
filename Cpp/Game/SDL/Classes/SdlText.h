@@ -1,8 +1,8 @@
 #ifndef SDL_TEXT_H
 #define SDL_TEXT_H
 
-#include "SDL.h"
-#include "SDL_ttf.h"
+#include "..\Include\SDL.h"
+#include "..\Include\Tff\SDL_ttf.h"
 #include <string>
 
 using namespace std;

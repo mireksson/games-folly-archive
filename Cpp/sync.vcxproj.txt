@@ -1,0 +1,99 @@
+📌 Script Overview — sync.vcxproj.ps1
+Purpose
+
+Automates Visual Studio C++ project maintenance by scanning the source directory and regenerating .vcxproj file entries so the project always reflects the current filesystem layout.
+
+✅ Features
+1️⃣ Automatic source file synchronization
+
+Scans project root recursively for:
+
+*.cpp → ClCompile
+
+*.h → ClInclude
+
+*.lib → None
+
+Automatically removes:
+
+Old / missing file entries
+
+Duplicate references
+
+No need to manually add/remove files in Visual Studio.
+
+2️⃣ Configuration-aware intermediate output layout
+
+All compiler and linker intermediates go to:
+
+ProjectRoot/
+ ├─ .debug/
+ │   ├─ Intermediate/   → Debug .obj, .tlog, temp
+ │   └─ FinalPDB/       → Debug .pdb (final linker PDB)
+ ├─ .release/
+     ├─ Intermediate/
+     └─ FinalPDB/
+
+
+✔ .exe output remains in bin/ or wherever VS normally places it
+✔ Final PDBs (not intermediate PDBs) are relocated
+✔ Auto-detects any Debug-like config name ("Debug", "Debug Win64", etc.)
+
+3️⃣ Library & include path fixing
+
+All discovered .lib files:
+
+Automatically added to AdditionalDependencies
+
+Their directories added to AdditionalLibraryDirectories
+
+All matching parent/include directories:
+
+Automatically added to AdditionalIncludeDirectories
+
+Additionally:
+
+Paths are converted to relative MSBuild form:
+
+$(ProjectDir)subfolder\...\libfile.lib
+
+
+→ safer for version-control and developer portability
+
+4️⃣ Filters (.vcxproj.filters) regeneration
+
+Maintains Visual Studio folder structure inside Solution Explorer:
+
+Source Files
+Header Files
+Lib Files
+
+
+Based on folder layout on disk
+→ keeps project UI tidy without manual sorting
+
+5️⃣ Duplicate XML cleanup
+
+Consolidates or recreates missing ClCompile / Link blocks
+
+Removes duplicate file/node definitions
+
+Ensures correct node placement so Visual Studio loads properly
+
+🚀 Result
+
+✔ Fully auto-maintained .vcxproj
+✔ Always up-to-date with filesystem
+✔ Zero VS warnings from duplicated entries
+✔ Clean build folder structure for Debug/Release
+✔ Checked-in project remains portable across systems
+
+🔁 Usage
+# Run inside folder containing vcxproj
+./sync.vcxproj.ps1
+
+# Or specify project explicitly
+./sync.vcxproj.ps1 -Vcxproj MyProject.vcxproj
+
+
+The script prints a summary of added/updated files each run.

@@ -1,7 +1,7 @@
 #ifndef SDL_APPLICATION_H
 #define SDL_APPLICATION_H
 
-#include "SDL.h"
+#include "..\Include\SDL.h"
 
 typedef class SdlApplication TSdlApplication;
 
