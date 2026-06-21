@@ -77,7 +77,7 @@
       <SubSystem>Console</SubSystem>
       <OutputFile>.\Bin\Folly-Debug.exe</OutputFile>
       <AdditionalDependencies>SDLmain.lib;odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs\Tff;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs;$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IntermediateDirectory>$(ProjectDir).Debug\intermediate\</IntermediateDirectory>
       <ProgramDatabaseFile>$(ProjectDir).debug\FinalPDB\$(TargetName).pdb</ProgramDatabaseFile>
     </Link>
@@ -110,7 +110,7 @@
       <SubSystem>Console</SubSystem>
       <OutputFile>.\Bin\Folly.exe</OutputFile>
       <AdditionalDependencies>SDLmain.lib;odbc32.lib;odbccp32.lib;SDL.lib;SDL_ttf.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs\Tff;D:\Projects\Games\Folly\Cpp\Game\SDL\Libs;$(ProjectDir)SDL\lib;$(ProjectDir)SDL_ttf\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>$(ProjectDir)Game\SDL\Libs\Tff;$(ProjectDir)Game\SDL\Libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <IgnoreSpecificDefaultLibraries>SDLmain.lib</IgnoreSpecificDefaultLibraries>
       <IntermediateDirectory>$(ProjectDir).Release\intermediate\</IntermediateDirectory>
       <ProgramDatabaseFile>$(ProjectDir).release\FinalPDB\$(TargetName).pdb</ProgramDatabaseFile>
