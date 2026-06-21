@@ -1,0 +1,210 @@
+Folder PATH listing for volume Data
+Volume serial number is 4089-2F30
+D:.
+¦   Folly.sln
+¦   Folly.vcxproj
+¦   Folly.vcxproj.filters
+¦   Folly.vcxproj.user
+¦   Folly.vs6..dsw
+¦   Folly.vs6.dsp
+¦   main.cpp
+¦   sync.vcxproj.ps1
+¦   sync.vcxproj.txt
+¦   tree.txt
+¦   
++---.debug
+¦   +---FinalPDB
+¦   ¦       Folly-Debug.pdb
+¦   ¦       
+¦   +---Intermediate
+¦       ¦   Astar.obj
+¦       ¦   AstarGraph.obj
+¦       ¦   AstarPath.obj
+¦       ¦   Folly-Debug.Build.CppClean.log
+¦       ¦   Folly-Debug.exe.recipe
+¦       ¦   Folly-Debug.ilk
+¦       ¦   Folly.log
+¦       ¦   folly.obj
+¦       ¦   main.obj
+¦       ¦   SdlApplication.obj
+¦       ¦   SdlCamera.obj
+¦       ¦   SdlSprite.obj
+¦       ¦   SdlSpritesDraw.obj
+¦       ¦   SdlText.obj
+¦       ¦   StrBasicNode.obj
+¦       ¦   StrIndex.obj
+¦       ¦   StrList.obj
+¦       ¦   StrNode.obj
+¦       ¦   StrRootNode.obj
+¦       ¦   StrTree.obj
+¦       ¦   StrTreeNode.obj
+¦       ¦   terrain.obj
+¦       ¦   vc145.pdb
+¦       ¦   walker.obj
+¦       ¦   
+¦       +---Folly.tlog
+¦               CL.command.1.tlog
+¦               Cl.items.tlog
+¦               CL.read.1.tlog
+¦               CL.write.1.tlog
+¦               Folly.lastbuildstate
+¦               link.command.1.tlog
+¦               link.read.1.tlog
+¦               link.secondary.1.tlog
+¦               link.write.1.tlog
+¦               
++---Bin
+¦   ¦   Folly-Debug.2013.exe
+¦   ¦   Folly-Debug.exe
+¦   ¦   Folly.2013.exe
+¦   ¦   Folly.cfg
+¦   ¦   libfreetype-6.dll
+¦   ¦   SDL.dll
+¦   ¦   SDL_ttf.dll
+¦   ¦   verdana.ttf
+¦   ¦   world.2002-09-14.map
+¦   ¦   world.2002-09-15.map
+¦   ¦   world.map
+¦   ¦   zlib1.dll
+¦   ¦   
+¦   +---images
+¦       ¦   folly.bmp
+¦       ¦   forest.bmp
+¦       ¦   gras.bmp
+¦       ¦   home.bmp
+¦       ¦   myr.bmp
+¦       ¦   sand.bmp
+¦       ¦   space.bmp
+¦       ¦   water.bmp
+¦       ¦   wolf.bmp
+¦       ¦   
+¦       +---32
+¦       ¦       folly.bmp
+¦       ¦       forest.bmp
+¦       ¦       gras.bmp
+¦       ¦       home.bmp
+¦       ¦       myr.bmp
+¦       ¦       sand.bmp
+¦       ¦       space.bmp
+¦       ¦       water.bmp
+¦       ¦       wolf.bmp
+¦       ¦       
+¦       +---64
+¦               folly.bmp
+¦               forest.bmp
+¦               gras.bmp
+¦               home.bmp
+¦               myr.bmp
+¦               sand.bmp
+¦               space.bmp
+¦               water.bmp
+¦               water2.bmp
+¦               wolf.bmp
+¦               
++---Game
+    ¦   folly.cpp
+    ¦   folly.h
+    ¦   
+    +---Astar
+    ¦       Astar.cpp
+    ¦       Astar.h
+    ¦       AstarGraph.cpp
+    ¦       AstarGraph.h
+    ¦       AstarPath.cpp
+    ¦       AstarPath.h
+    ¦       priorityQueue.h
+    ¦       
+    +---SDL
+    ¦   +---Classes
+    ¦   ¦       SdlApplication.cpp
+    ¦   ¦       SdlApplication.h
+    ¦   ¦       SdlCamera.cpp
+    ¦   ¦       SdlCamera.h
+    ¦   ¦       SdlSprite.cpp
+    ¦   ¦       SdlSprite.h
+    ¦   ¦       SdlSpritesDraw.cpp
+    ¦   ¦       SdlSpritesDraw.h
+    ¦   ¦       SdlText.cpp
+    ¦   ¦       SdlText.h
+    ¦   ¦       
+    ¦   +---Include
+    ¦   ¦   ¦   begin_code.h
+    ¦   ¦   ¦   close_code.h
+    ¦   ¦   ¦   SDL.h
+    ¦   ¦   ¦   SDL_active.h
+    ¦   ¦   ¦   SDL_audio.h
+    ¦   ¦   ¦   SDL_byteorder.h
+    ¦   ¦   ¦   SDL_cdrom.h
+    ¦   ¦   ¦   SDL_config.h
+    ¦   ¦   ¦   SDL_config_dreamcast.h
+    ¦   ¦   ¦   SDL_config_macos.h
+    ¦   ¦   ¦   SDL_config_macosx.h
+    ¦   ¦   ¦   SDL_config_minimal.h
+    ¦   ¦   ¦   SDL_config_nds.h
+    ¦   ¦   ¦   SDL_config_os2.h
+    ¦   ¦   ¦   SDL_config_symbian.h
+    ¦   ¦   ¦   SDL_config_win32.h
+    ¦   ¦   ¦   SDL_copying.h
+    ¦   ¦   ¦   SDL_cpuinfo.h
+    ¦   ¦   ¦   SDL_endian.h
+    ¦   ¦   ¦   SDL_error.h
+    ¦   ¦   ¦   SDL_events.h
+    ¦   ¦   ¦   SDL_getenv.h
+    ¦   ¦   ¦   SDL_joystick.h
+    ¦   ¦   ¦   SDL_keyboard.h
+    ¦   ¦   ¦   SDL_keysym.h
+    ¦   ¦   ¦   SDL_loadso.h
+    ¦   ¦   ¦   SDL_main.h
+    ¦   ¦   ¦   SDL_mouse.h
+    ¦   ¦   ¦   SDL_mutex.h
+    ¦   ¦   ¦   SDL_name.h
+    ¦   ¦   ¦   SDL_opengl.h
+    ¦   ¦   ¦   SDL_platform.h
+    ¦   ¦   ¦   SDL_quit.h
+    ¦   ¦   ¦   SDL_rwops.h
+    ¦   ¦   ¦   SDL_stdinc.h
+    ¦   ¦   ¦   SDL_syswm.h
+    ¦   ¦   ¦   SDL_thread.h
+    ¦   ¦   ¦   SDL_timer.h
+    ¦   ¦   ¦   SDL_types.h
+    ¦   ¦   ¦   SDL_version.h
+    ¦   ¦   ¦   SDL_video.h
+    ¦   ¦   ¦   
+    ¦   ¦   +---Tff
+    ¦   ¦           SDL_ttf.h
+    ¦   ¦           
+    ¦   +---Libs
+    ¦       ¦   SDL.dll
+    ¦       ¦   SDL.lib
+    ¦       ¦   SDLmain.lib
+    ¦       ¦   
+    ¦       +---Tff
+    ¦               libfreetype-6.dll
+    ¦               SDL_ttf.dll
+    ¦               SDL_ttf.lib
+    ¦               zlib1.dll
+    ¦               
+    +---StrClasses
+    ¦       StrBasicNode.cpp
+    ¦       StrBasicNode.h
+    ¦       StrIndex.cpp
+    ¦       StrIndex.h
+    ¦       StrList.cpp
+    ¦       StrList.h
+    ¦       StrNode.cpp
+    ¦       StrNode.h
+    ¦       StrRootNode.cpp
+    ¦       StrRootNode.h
+    ¦       StrTree.cpp
+    ¦       StrTree.h
+    ¦       StrTreeNode.cpp
+    ¦       StrTreeNode.h
+    ¦       
+    +---Terrain
+    ¦       terrain.cpp
+    ¦       terrain.h
+    ¦       
+    +---Walker
+            walker.cpp
+            walker.h
+            
